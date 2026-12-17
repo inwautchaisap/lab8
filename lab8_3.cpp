@@ -2,7 +2,26 @@
 using namespace std;
 
 char before(char x){
-	//Write your function definition here
+
+	char alphabets[26] = {'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z'};
+	bool check = false;
+
+	for(int i=0; i<26; i++){
+		if(x == alphabets[i]){
+			check = true;
+		}
+	}
+
+	if(check == false){
+		return '0';
+	} else{
+		if(x == 'A'){
+			return 'Z';
+		} else{
+			return x - 1;
+		}
+	}
+
 }
 
 int main(){
